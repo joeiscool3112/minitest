@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f0ec;
+}
+
+
+.profilecard {
+  background: #e8dccb;
+  border-radius: 25px;
+  width: 450px;
+  margin: 40px auto;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  transform: scale(1.2);
+}
+
+
+.cardname {
+  background: white;
+  width: 350px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+
+#name {
+  margin-top: 20px;
+  color: #3b3b3b;
+}
+
+
+#pfp {
+  width: 180px;
+  border-radius: 50%;
+  margin: 15px 0;
+}
+
+
+p, li {
+  color: #555;
+}
+
+
+.footer {
+  background: #e8dccb;
+  width: 370px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+
+a {
+  color: #4a6fa5;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+a:hover {
+  color: purple;
+  font-size: x-large;
+}
+
+.job {
+    background: white;
+  width: 370px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+}
