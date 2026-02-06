@@ -10,7 +10,7 @@ C2: Git: Phân biệt git add và git commit. Tại sao chúng ta nên chia nhi�
 
 
 C3: HTML: Tại sao nên dùng các thẻ ngữ nghĩa (semantic tags) như `<header>`, `<main>`, `<footer>` thay vì chỉ dùng toàn thẻ `<div>`?
-- thẻ ngữ nghĩa không có tác dụng thay đổi cấu trúc của code nhưng nó giúp bố cục code mạch lạc, rõ ràng cho mình có thể dễ dàng đọc lại đoạn code để sửa sau này.
+- thẻ ngữ nghĩa không có tác dụng thay đổi cấu trúc của code nhưng nó giúp bố cục code mạch lạc, rõ ràng cho mình có thể dễ dàng đọc lại đoạn code để sửa sau này. <br>
 `<header>` tiêu đề<br>
 `<main>` nội dung chính<br>
 `<footer>` thẻ ở dưới chân.<br>
